@@ -1,5 +1,5 @@
 # 關於
-此專案為[交大資工考古題系統](https://github.com/NCTUCSUnion/pastexam)基於 MIT 協議的分支版本，針對中興大學應用數學系進行相應調整。如果你喜歡這個專案，請到原始專案儲存庫給他們一個 start！
+此專案為[交大資工考古題系統](https://github.com/NCTUCSUnion/pastexam)基於 MIT 協議的分支版本，針對中興大學應用數學系進行相應調整。如果你喜歡這個專案，請到原始專案儲存庫給他們一個 star！
 
 # 使用說明
 - 連上[網站](https://passexam.iach.cc/)看考古題
